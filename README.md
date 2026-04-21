@@ -28,8 +28,8 @@ The project demonstrates a complete data science workflow, including:
 
 ## 📂 Dataset
 The dataset contains medical attributes such as:
--Age
--Sex
+-** Age
+-** Sex
 -Chest pain type
 -Cholesterol
 -Blood pressure
@@ -37,15 +37,15 @@ The dataset contains medical attributes such as:
 
 ## 📊 Machine Learning Model
 This project may use one or more of the following algorithms:
-Logistic Regression
-Random Forest
-Decision Tree
+-Logistic Regression
+-Random Forest
+-Decision Tree
 
 ## 📈 Model Evaluation
-Accuracy Score
-Precision
-Recall
-Confusion Matrix
+-Accuracy Score
+-Precision
+-Recall
+-Confusion Matrix
 
 👩‍💻 Author
 Nandani Kumari
