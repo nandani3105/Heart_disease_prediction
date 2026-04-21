@@ -8,7 +8,7 @@ A Machine Learning project that predicts the likelihood of heart disease based o
 This project aims to build a predictive model that can determine whether a person is at risk of heart disease using clinical data such as age, cholesterol level, blood pressure, and more.
 
 The project demonstrates a complete data science workflow, including:
--Data preprocessing
+-** Data preprocessing **
 -Exploratory Data Analysis (EDA)
 -Model building
 -Model evaluation
