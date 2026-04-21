@@ -19,11 +19,15 @@ The project demonstrates a complete data science workflow, including:
 
 ## 🚀 Features
 📊 Data visualization and analysis
+
 🤖 Machine learning model for prediction
+
 ⚡ Fast and simple prediction system
+
 📈 Performance evaluation (accuracy, confusion matrix, etc.)
 
 ## 🧠 Technologies Used
+
 -**Python**🐍
 
 -**NumPy**
@@ -36,6 +40,7 @@ The project demonstrates a complete data science workflow, including:
 
 ## 📂 Dataset
 The dataset contains medical attributes such as:
+
 -**Age**
 
 -**Sex**
@@ -50,6 +55,7 @@ The dataset contains medical attributes such as:
 
 ## 📊 Machine Learning Model
 This project may use one or more of the following algorithms:
+
 -**Logistic Regression**
 
 -**Random Forest**
@@ -57,6 +63,7 @@ This project may use one or more of the following algorithms:
 -**Decision Tree**
 
 ## 📈 Model Evaluation
+
 -**Accuracy Score**
 
 -**Precision**
